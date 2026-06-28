@@ -1,0 +1,12 @@
+{
+  "name": "patient-query-manager",
+  "version": "1.0.0",
+  "description": "Patient query management for a medical practice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
